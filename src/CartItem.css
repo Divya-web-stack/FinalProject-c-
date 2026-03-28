@@ -1,0 +1,143 @@
+.cart-container {
+  padding: 3rem 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Outfit', sans-serif;
+}
+
+.empty-cart-message {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #555;
+  margin: 4rem 0;
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.cart-items-wrapper {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cart-item {
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  align-items: center;
+  gap: 2rem;
+  transition: transform 0.2s ease;
+}
+
+.cart-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.cart-item-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item-details {
+  flex-grow: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.cart-item-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  width: 200px;
+}
+
+.cart-item-cost {
+  font-size: 1.2rem;
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+.cart-item-quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f7faf7;
+  padding: 0.5rem;
+  border-radius: 8px;
+}
+
+.cart-item-button {
+  background-color: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  color: #2e7d32;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.cart-item-button:hover {
+  background-color: #c8e6c9;
+}
+
+.cart-item-quantity-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  width: 24px;
+  text-align: center;
+}
+
+.cart-item-total {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+  width: 140px;
+}
+
+.cart-item-delete {
+  background-color: #ffebee;
+  color: #c62828;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cart-item-delete:hover {
+  background-color: #ffcdd2;
+}
+
+.cart-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.checkout-button {
+  background-color: #1565c0 !important;
+}
+
+.checkout-button:hover {
+  background-color: #0d47a1 !important;
+  box-shadow: 0 12px 20px rgba(13, 71, 161, 0.4) !important;
+}
